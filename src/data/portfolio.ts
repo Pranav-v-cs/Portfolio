@@ -9,7 +9,7 @@ export const portfolioData = {
   ],
   stats: [
     { label: 'Experience', value: '3', suffix: 'Years' },
-    { label: 'Projects Built', value: '10', suffix: '' },
+    { label: 'Projects Built', value: '12', suffix: '' },
     { label: 'Web Applications', value: '5', suffix: '' },
     { label: 'Technologies', value: '10', suffix: '' },
   ],
@@ -102,7 +102,7 @@ export const portfolioData = {
       description:
         'Self-balancing two-wheel robot built on STM32F103 with MPU6050 IMU sensing, driven by bare-metal C and a closed-loop PID control system.',
       tags: ['STM32', 'MPU6050', 'Bare Metal', 'C', 'Robotics', 'PID'],
-      categories: ['IoT'],
+      categories: ['Robotics', 'IoT'],
       link: 'https://github.com/Pranav-v-cs/Self-Balancing-Robot-Bare-Metal-STM',
       image: null,
       gradient: 'from-emerald-500/20 to-sky-500/20',
@@ -136,6 +136,36 @@ export const portfolioData = {
       link: 'https://github.com/Pranav-v-cs/path-finding-algorithm-visualizer',
       image: null,
       gradient: 'from-fuchsia-500/20 to-indigo-500/20',
+    },
+    {
+      title: 'Autonomous Navigation',
+      description:
+        '2D LiDAR-inertial SLAM system with a Raspberry Pi sensor node streaming RPLIDAR A1 and MPU-6050 data over UDP to a macOS visualizer that runs IMU-assisted ICP and builds a live occupancy grid.',
+      tags: ['C++', 'SLAM', 'RPLIDAR', 'MPU-6050', 'Raspberry Pi', 'OpenCV', 'Robotics'],
+      categories: ['Robotics', 'IoT'],
+      link: 'https://github.com/Pranav-v-cs/Autonomous-Navigation',
+      image: null,
+      gradient: 'from-lime-500/20 to-emerald-500/20',
+    },
+    {
+      title: "Rubik's Cube Solver",
+      description:
+        "Rubik's Cube solver with a Python/C++ solving core and a visualizer for exploring cube states and solution steps.",
+      tags: ['C++', 'Python', 'Algorithms', 'Visualization'],
+      categories: [],
+      link: 'https://github.com/Pranav-v-cs/rubiks-cube-solver',
+      image: null,
+      gradient: 'from-orange-500/20 to-yellow-500/20',
+    },
+    {
+      title: 'TTYper',
+      description:
+        'Terminal-based typing practice and test tool built with C++ and ncurses, with live WPM/accuracy tracking, selectable word counts, and real-time visual feedback.',
+      tags: ['C++', 'ncurses', 'CLI', 'Terminal'],
+      categories: [],
+      link: 'https://github.com/Pranav-v-cs/TTYper',
+      image: null,
+      gradient: 'from-slate-500/20 to-zinc-500/20',
     },
   ],
   location: 'Coimbatore, India',

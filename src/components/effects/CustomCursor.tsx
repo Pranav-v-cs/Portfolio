@@ -7,7 +7,9 @@ import { useMousePosition } from '../../hooks/useMousePosition'
 export function CustomCursor() {
   const { x, y } = useMousePosition()
   const [onAccent, setOnAccent] = useState(false)
-  const [isMobile, setIsMobile] = useState(true)
+  const [isMobile, setIsMobile] = useState(() =>
+    typeof window !== 'undefined' ? !window.matchMedia('(min-width: 1024px)').matches : true
+  )
 
   const checkAccent = useCallback((target: HTMLElement | null) => {
     let el: HTMLElement | null = target
@@ -22,8 +24,9 @@ export function CustomCursor() {
 
   useLayoutEffect(() => {
     const mq = window.matchMedia('(min-width: 1024px)')
-    setIsMobile(!mq.matches)
-    if (!mq.matches) return
+    const onChange = (e: MediaQueryListEvent) => setIsMobile(!e.matches)
+    mq.addEventListener('change', onChange)
+    if (!mq.matches) return () => mq.removeEventListener('change', onChange)
 
     document.documentElement.setAttribute('style', 'cursor: none !important')
     const sheet = new CSSStyleSheet()
@@ -33,6 +36,7 @@ export function CustomCursor() {
     const handle = (e: MouseEvent) => setOnAccent(checkAccent(e.target as HTMLElement))
     document.addEventListener('mouseover', handle)
     return () => {
+      mq.removeEventListener('change', onChange)
       document.documentElement.removeAttribute('style')
       document.adoptedStyleSheets = document.adoptedStyleSheets.filter(s => s !== sheet)
       document.removeEventListener('mouseover', handle)

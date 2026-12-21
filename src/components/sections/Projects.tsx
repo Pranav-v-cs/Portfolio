@@ -11,6 +11,7 @@ import { ExternalLink } from 'lucide-react'
 const categories = [
   { value: 'all', label: 'All' },
   { value: 'Web', label: 'Web' },
+  { value: 'Robotics', label: 'Robotics' },
   { value: 'IoT', label: 'IoT' },
   { value: 'AIML', label: 'AI/ML' },
 ]
