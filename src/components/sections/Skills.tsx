@@ -3,12 +3,12 @@ import { ScrollReveal } from '../effects/ScrollReveal'
 import { skillIcons } from '../../data/portfolio'
 
 const groups = [
-  { label: 'Embedded & IoT', skills: ['Raspberry Pi', 'Arduino', 'ESP32', 'STM32', 'MQTT', 'ROS', 'CMake', 'Jetson Nano Orin'] },
-  { label: 'Programming', skills: ['Python', 'Java', 'C++', 'C'] },
-  { label: 'Frontend', skills: ['JavaScript', 'React', 'Next.js', 'Tailwind CSS', 'HTML', 'CSS'] },
-  { label: 'Backend', skills: ['Node.js', 'Express.js', 'FastAPI', 'Flask', 'Django', 'MySQL', 'SQLite', 'PostgreSQL', 'MongoDB'] },
+  { label: 'Robotics & Embedded', skills: ['Raspberry Pi', 'Arduino', 'ESP32', 'STM32', 'MQTT', 'ROS', 'CMake', 'Jetson Nano Orin'] },
   { label: 'AI & ML', skills: ['PyTorch', 'Scikit-learn', 'OpenCV', 'LMStudio', 'Ollama'] },
+  { label: 'Programming', skills: ['Python', 'Java', 'C++', 'C'] },
   { label: 'Tools', skills: ['Git', 'Linux', 'GitHub', 'Figma', 'Shell', 'Vercel', 'Render', 'Railway', 'Docker', 'Postman'] },
+  { label: 'Backend', skills: ['Node.js', 'Express.js', 'FastAPI', 'Flask', 'Django', 'MySQL', 'SQLite', 'PostgreSQL', 'MongoDB'] },
+  { label: 'Frontend', skills: ['JavaScript', 'React', 'Next.js', 'Tailwind CSS', 'HTML', 'CSS'] },
 ]
 
 function MarqueeRow({ skills, reverse }: { skills: string[]; reverse: boolean }) {

@@ -48,54 +48,14 @@ export const portfolioData = {
   ],
   projects: [
     {
-      title: 'Finlytics',
+      title: 'Autonomous Navigation',
       description:
-        'Personal finance analytics platform featuring expense tracking, budgeting, AI-powered insights, interactive dashboards, and secure authentication.',
-      tags: ['React', 'Node.js', 'PostgreSQL', 'Tailwind CSS', 'AI', 'Analytics'],
-      categories: ['Web', 'AIML'],
-      link: 'https://frontend-pranav-v.vercel.app/',
+        '2D LiDAR-inertial SLAM system with a Raspberry Pi sensor node streaming RPLIDAR A1 and MPU-6050 data over UDP to a macOS visualizer that runs IMU-assisted ICP and builds a live occupancy grid.',
+      tags: ['C++', 'SLAM', 'RPLIDAR', 'MPU-6050', 'Raspberry Pi', 'OpenCV', 'Robotics'],
+      categories: ['Robotics', 'IoT'],
+      link: 'https://github.com/Pranav-v-cs/Autonomous-Navigation',
       image: null,
-      gradient: 'from-accent/20 to-lime-500/20',
-    },
-    {
-      title: 'Transformer-Based Text Summarizer',
-      description:
-        'Full-stack application that uses a custom Transformer model to generate abstractive text summaries through a Flask API and React frontend.',
-      tags: ['Python', 'PyTorch', 'Flask', 'React', 'NLP', 'Machine Learning'],
-      categories: ['Web', 'AIML'],
-      link: null,
-      image: null,
-      gradient: 'from-blue-500/20 to-indigo-500/20',
-    },
-    {
-      title: 'Quantum Quad – Water Quality Analytics',
-      description:
-        'IoT-powered dashboard for monitoring water quality, visualizing sensor data, and predicting trends using clustering algorithms.',
-      tags: ['React', 'FastAPI', 'PostgreSQL', 'IoT', 'Data Visualization', 'Machine Learning'],
-      categories: ['Web', 'IoT', 'AIML'],
-      link: 'https://github.com/Pranav-v-cs/quantum_quad',
-      image: null,
-      gradient: 'from-cyan-500/20 to-teal-500/20',
-    },
-    {
-      title: 'Touchless Smart Door System',
-      description:
-        'Computer vision-based smart access system with face recognition, gesture control, MQTT communication, and distributed edge computing.',
-      tags: ['Python', 'OpenCV', 'MQTT', 'ESP32', 'Raspberry Pi', 'Computer Vision'],
-      categories: ['IoT'],
-      link: null,
-      image: null,
-      gradient: 'from-rose-500/20 to-purple-500/20',
-    },
-    {
-      title: 'LLM-Enhanced Constant Folding & Code Optimization',
-      description:
-        'AI-assisted compiler optimization demonstrator that pairs a C-based compiler with a Large Language Model to detect constant expressions, simplify them at compile time, and validate semantic correctness of suggested optimizations.',
-      tags: ['C', 'LLM', 'Compiler Optimization', 'Code Analysis', 'AI'],
-      categories: ['AIML'],
-      link: 'https://llm-enhanced-constant-folding.vercel.app',
-      image: null,
-      gradient: 'from-amber-500/20 to-orange-500/20',
+      gradient: 'from-lime-500/20 to-emerald-500/20',
     },
     {
       title: 'Self-Balancing Robot',
@@ -118,6 +78,26 @@ export const portfolioData = {
       gradient: 'from-violet-500/20 to-fuchsia-500/20',
     },
     {
+      title: 'Transformer-Based Text Summarizer',
+      description:
+        'Full-stack application that uses a custom Transformer model to generate abstractive text summaries through a Flask API and React frontend.',
+      tags: ['Python', 'PyTorch', 'Flask', 'React', 'NLP', 'Machine Learning'],
+      categories: ['Web', 'AIML'],
+      link: null,
+      image: null,
+      gradient: 'from-blue-500/20 to-indigo-500/20',
+    },
+    {
+      title: 'LLM-Enhanced Constant Folding & Code Optimization',
+      description:
+        'AI-assisted compiler optimization demonstrator that pairs a C-based compiler with a Large Language Model to detect constant expressions, simplify them at compile time, and validate semantic correctness of suggested optimizations.',
+      tags: ['C', 'LLM', 'Compiler Optimization', 'Code Analysis', 'AI'],
+      categories: ['AIML'],
+      link: 'https://llm-enhanced-constant-folding.vercel.app',
+      image: null,
+      gradient: 'from-amber-500/20 to-orange-500/20',
+    },
+    {
       title: 'RISC-V RAG Assistant',
       description:
         'Fully offline retrieval-augmented generation assistant for the RISC-V instruction set, answering natural-language questions grounded in the official documentation with streamed answers and source citations.',
@@ -126,6 +106,36 @@ export const portfolioData = {
       link: 'https://github.com/Pranav-v-cs/rag-risc-v',
       image: null,
       gradient: 'from-sky-500/20 to-violet-500/20',
+    },
+    {
+      title: 'Touchless Smart Door System',
+      description:
+        'Computer vision-based smart access system with face recognition, gesture control, MQTT communication, and distributed edge computing.',
+      tags: ['Python', 'OpenCV', 'MQTT', 'ESP32', 'Raspberry Pi', 'Computer Vision'],
+      categories: ['IoT'],
+      link: null,
+      image: null,
+      gradient: 'from-rose-500/20 to-purple-500/20',
+    },
+    {
+      title: 'Quantum Quad – Water Quality Analytics',
+      description:
+        'IoT-powered dashboard for monitoring water quality, visualizing sensor data, and predicting trends using clustering algorithms.',
+      tags: ['React', 'FastAPI', 'PostgreSQL', 'IoT', 'Data Visualization', 'Machine Learning'],
+      categories: ['Web', 'IoT', 'AIML'],
+      link: 'https://github.com/Pranav-v-cs/quantum_quad',
+      image: null,
+      gradient: 'from-cyan-500/20 to-teal-500/20',
+    },
+    {
+      title: 'Finlytics',
+      description:
+        'Personal finance analytics platform featuring expense tracking, budgeting, AI-powered insights, interactive dashboards, and secure authentication.',
+      tags: ['React', 'Node.js', 'PostgreSQL', 'Tailwind CSS', 'AI', 'Analytics'],
+      categories: ['Web', 'AIML'],
+      link: 'https://frontend-pranav-v.vercel.app/',
+      image: null,
+      gradient: 'from-accent/20 to-lime-500/20',
     },
     {
       title: 'Pathfinding Algorithm Visualizer',
@@ -138,14 +148,14 @@ export const portfolioData = {
       gradient: 'from-fuchsia-500/20 to-indigo-500/20',
     },
     {
-      title: 'Autonomous Navigation',
+      title: 'TTYper',
       description:
-        '2D LiDAR-inertial SLAM system with a Raspberry Pi sensor node streaming RPLIDAR A1 and MPU-6050 data over UDP to a macOS visualizer that runs IMU-assisted ICP and builds a live occupancy grid.',
-      tags: ['C++', 'SLAM', 'RPLIDAR', 'MPU-6050', 'Raspberry Pi', 'OpenCV', 'Robotics'],
-      categories: ['Robotics', 'IoT'],
-      link: 'https://github.com/Pranav-v-cs/Autonomous-Navigation',
+        'Terminal-based typing practice and test tool built with C++ and ncurses, with live WPM/accuracy tracking, selectable word counts, and real-time visual feedback.',
+      tags: ['C++', 'ncurses', 'CLI', 'Terminal'],
+      categories: [],
+      link: 'https://github.com/Pranav-v-cs/TTYper',
       image: null,
-      gradient: 'from-lime-500/20 to-emerald-500/20',
+      gradient: 'from-slate-500/20 to-zinc-500/20',
     },
     {
       title: "Rubik's Cube Solver",
@@ -156,16 +166,6 @@ export const portfolioData = {
       link: 'https://github.com/Pranav-v-cs/rubiks-cube-solver',
       image: null,
       gradient: 'from-orange-500/20 to-yellow-500/20',
-    },
-    {
-      title: 'TTYper',
-      description:
-        'Terminal-based typing practice and test tool built with C++ and ncurses, with live WPM/accuracy tracking, selectable word counts, and real-time visual feedback.',
-      tags: ['C++', 'ncurses', 'CLI', 'Terminal'],
-      categories: [],
-      link: 'https://github.com/Pranav-v-cs/TTYper',
-      image: null,
-      gradient: 'from-slate-500/20 to-zinc-500/20',
     },
   ],
   location: 'Coimbatore, India',
