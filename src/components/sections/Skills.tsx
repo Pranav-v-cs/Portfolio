@@ -3,12 +3,14 @@ import { ScrollReveal } from '../effects/ScrollReveal'
 import { skillIcons } from '../../data/portfolio'
 
 const groups = [
-  { label: 'Robotics & Embedded', skills: ['Raspberry Pi', 'Arduino', 'ESP32', 'STM32', 'MQTT', 'ROS', 'CMake', 'Jetson Nano Orin'] },
-  { label: 'AI & ML', skills: ['PyTorch', 'Scikit-learn', 'OpenCV', 'LMStudio', 'Ollama'] },
-  { label: 'Programming', skills: ['Python', 'Java', 'C++', 'C'] },
-  { label: 'Tools', skills: ['Git', 'Linux', 'GitHub', 'Figma', 'Shell', 'Vercel', 'Render', 'Railway', 'Docker', 'Postman'] },
-  { label: 'Backend', skills: ['Node.js', 'Express.js', 'FastAPI', 'Flask', 'Django', 'MySQL', 'SQLite', 'PostgreSQL', 'MongoDB'] },
-  { label: 'Frontend', skills: ['JavaScript', 'React', 'Next.js', 'Tailwind CSS', 'HTML', 'CSS'] },
+  { label: 'Robotics', skills: ['ROS', 'Jetson Nano Orin', 'MQTT', 'Raspberry Pi'] },
+  { label: 'Embedded', skills: ['STM32', 'ESP32', 'Arduino', 'CMake', 'C'] },
+  { label: 'ML, CV & Perception', skills: ['PyTorch', 'OpenCV', 'Scikit-learn', 'LMStudio', 'Ollama'] },
+  { label: 'Systems', skills: ['C++', 'Python', 'Linux', 'Shell', 'Git', 'Docker'] },
+  { label: 'Programming', skills: ['Java', 'JavaScript'] },
+  { label: 'Tools', skills: ['GitHub', 'Figma', 'Vercel', 'Render', 'Railway', 'Postman'] },
+  { label: 'Backend', skills: ['FastAPI', 'Flask', 'Node.js', 'Express.js', 'Django', 'MySQL', 'SQLite', 'PostgreSQL', 'MongoDB'] },
+  { label: 'Frontend', skills: ['React', 'Next.js', 'Tailwind CSS', 'HTML', 'CSS'] },
 ]
 
 function MarqueeRow({ skills, reverse }: { skills: string[]; reverse: boolean }) {
@@ -86,12 +88,12 @@ export function Skills() {
         </ScrollReveal>
         <ScrollReveal delay={0.1}>
           <h2 className="mb-2 text-4xl font-bold tracking-tight text-[#1a1a1a] dark:text-[#f5f5f0] sm:text-5xl">
-            Tools & technologies
+            Robotics &amp; engineering stack
           </h2>
         </ScrollReveal>
         <ScrollReveal delay={0.15}>
           <p className="mb-10 text-base text-secondary">
-            Technologies I work with day-to-day.
+            Hardware, perception, and systems tooling I work with.
           </p>
         </ScrollReveal>
 

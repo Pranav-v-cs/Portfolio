@@ -76,7 +76,7 @@ export function Contact() {
         </ScrollReveal>
         <ScrollReveal delay={0.15}>
           <p className="mb-12 text-base text-secondary">
-            Have a project in mind? Let&apos;s build something together.
+            Reach out about research, collaboration, or my work.
           </p>
         </ScrollReveal>
 
@@ -124,7 +124,7 @@ export function Contact() {
                   Message <span className="text-accent">*</span>
                 </label>
                 <Textarea
-                  placeholder="Tell me about your project..."
+                  placeholder="Write a message..."
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   required
@@ -169,7 +169,7 @@ export function Contact() {
                 >
                   pranav.vijayakumar216@gmail.com
                 </a>
-                <p className="mt-1 text-xs text-tertiary">Always happy to chat</p>
+                <p className="mt-1 text-xs text-tertiary">Academic &amp; project inquiries</p>
               </div>
 
               <div className="glass-card p-5">
@@ -177,7 +177,7 @@ export function Contact() {
                   <MapPin size={18} />
                 </div>
                 <p className="text-sm text-secondary">Remote / Worldwide</p>
-                <p className="mt-1 text-xs text-tertiary">Available for freelance</p>
+                <p className="mt-1 text-xs text-tertiary">Research &amp; collaboration</p>
               </div>
 
               <div className="glass-card p-5">

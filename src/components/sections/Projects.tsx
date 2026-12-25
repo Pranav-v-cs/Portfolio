@@ -11,9 +11,10 @@ import { ExternalLink } from 'lucide-react'
 const categories = [
   { value: 'all', label: 'All' },
   { value: 'Robotics', label: 'Robotics' },
-  { value: 'AIML', label: 'AI/ML' },
-  { value: 'IoT', label: 'IoT' },
-  { value: 'Web', label: 'Web' },
+  { value: 'Embedded', label: 'Embedded' },
+  { value: 'ML/CV/Perception', label: 'ML / CV / Perception' },
+  { value: 'Systems', label: 'Systems' },
+  { value: 'Other', label: 'Other' },
 ]
 
 function ProjectCard({
@@ -111,12 +112,12 @@ export function Projects() {
         </ScrollReveal>
         <ScrollReveal delay={0.1}>
           <h2 className="mb-2 text-4xl font-bold tracking-tight text-[#1a1a1a] dark:text-[#f5f5f0] sm:text-5xl">
-            Selected work
+            Robotics &amp; systems projects
           </h2>
         </ScrollReveal>
         <ScrollReveal delay={0.15}>
           <p className="mb-10 text-base text-secondary">
-            A collection of projects I&apos;ve built and designed.
+            Autonomous platforms, embedded hardware, perception, and the systems behind them.
           </p>
         </ScrollReveal>
 

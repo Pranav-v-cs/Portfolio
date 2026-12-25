@@ -1,15 +1,15 @@
 # Pranav's Portfolio
 
-Hey, welcome to the source of my little corner of the internet. This is where I show what I build, who I am, and what I care about as a developer. It's designed to feel clean, intentional, and a bit playful — like the work itself.
+Welcome to the source of my corner of the internet. This is where I share the robotics, embedded, and perception systems I build, along with a bit about who I am and what I'm working toward. It's designed to feel clean, intentional, and a bit playful — like the work itself.
 
 ## What's inside
 
-The site has five sections that walk through my story:
+The site has five sections that walk through my work:
 
-- **Hero** — a quick hello with my name and what I do, plus a status badge and a way to reach me
+- **Hero** — a quick hello with my name, role, and location
 - **About** — who I am beyond the code, some stats, and an interactive dot-matrix avatar (hover to reveal the photo, click to keep it)
-- **Projects** — a few things I've built, filtered by category. Each card tilts when you move your mouse
-- **Skills** — the tools I use, grouped and scrolling like marquees. Hover to pause if something catches your eye
+- **Projects** — robotics, embedded, ML/CV/perception, and systems projects, prioritized in that order and filtered by category. Each card tilts when you move your mouse
+- **Skills** — the tools I use, grouped in priority order and scrolling like marquees. Hover to pause if something catches your eye
 - **Contact** — a working form that sends me a message (no backend needed, it goes through Web3Forms)
 
 ## Built with
@@ -62,11 +62,11 @@ portfolio/
 │   │   └── portfolio.ts   # All my personal content in one place
 │   ├── hooks/
 │   │   ├── useMousePosition.ts
-│   │   └── useTheme.ts
+│   │   └── useTheme.tsx
 │   └── lib/
 │       └── utils.ts
 ```
 
 ## Making it yours
 
-Everything personal — name, bio, projects, skills, links — lives in `src/data/portfolio.ts`. Change it there and the site updates. The accent colors and theme values are in `src/index.css` as CSS custom properties.
+Everything personal — name, bio, projects, skills, links — lives in `src/data/portfolio.ts`. Change it there and the site updates. The accent colors and theme values are in `src/index.css` as CSS custom properties. Category tabs and their order live in `src/components/sections/Projects.tsx`; skills groups live in `src/components/sections/Skills.tsx`.

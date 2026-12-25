@@ -2,7 +2,7 @@
 
 import { useRef } from 'react'
 import { motion, useScroll, useTransform } from 'framer-motion'
-import { ArrowDown, Mail, MapPin } from 'lucide-react'
+import { ArrowDown, MapPin } from 'lucide-react'
 import { Magnetic } from '../effects/Magnetic'
 import { Button } from '../ui/button'
 import { portfolioData } from '../../data/portfolio'
@@ -61,8 +61,8 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.2 }}
         >
-          <span className="h-1.5 w-1.5 rounded-full bg-accent animate-pulse" />
-          Available for work
+          <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+          Robotics · Embedded · Perception
         </motion.div>
 
         <motion.div
@@ -139,20 +139,18 @@ export function Hero() {
           <Magnetic>
             <Button
               size="lg"
-              onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-              className="gap-2"
+              onClick={scrollToProjects}
             >
-              <Mail size={16} />
-              Get in touch
+              Explore projects
             </Button>
           </Magnetic>
           <Magnetic>
             <Button
               variant="outline"
               size="lg"
-              onClick={scrollToProjects}
+              onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
             >
-              View work
+              About me
             </Button>
           </Magnetic>
         </motion.div>
